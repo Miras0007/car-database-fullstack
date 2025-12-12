@@ -1,0 +1,35 @@
+# Backend (Java/Spring Boot)
+cardatabase/.gradle/
+cardatabase/build/
+cardatabase/.idea/
+cardatabase/*.iml
+cardatabase/.DS_Store
+
+# Frontend (Node.js/React)
+car-frontend/node_modules/
+car-frontend/dist/
+car-frontend/.vite/
+car-frontend/.DS_Store
+car-frontend/coverage/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+
+# PDF файлы (лабораторные работы) - опционально
+# "Новая папка 2/"
